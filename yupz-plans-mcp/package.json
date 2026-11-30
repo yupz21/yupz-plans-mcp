@@ -1,0 +1,13 @@
+{
+  "name": "yupz-plans-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for YUPZ PLANS on the Muse Connector Platform (Vercel Serverless)",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@vercel/node": "^3.2.0",
+    "typescript": "^5.6.3"
+  }
+}
